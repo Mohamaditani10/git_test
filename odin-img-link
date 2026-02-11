@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset = "UTF-8">
+        <title>img-kink</title>
+    </head>
+    <body>
+        <h1>home bage</h1>
+        <!--link  <a> /href  /tarqet /rel -->
+        <a href = "https://www.theodinproject.com/lessons/foundations-links-and-images" target="_blank" rel = "noreferrer">about project</a>
+        <hr> <!-- name folder / name file -->
+        <a href = "index/odin.html" rel = "neroferrer" >info</a>
+        <br>
+        <img src = "img/bentley-mulliner-7680x4320-25194.jpg" width="800px" height="500px" alt = "car">
+    </body>
+</html>
